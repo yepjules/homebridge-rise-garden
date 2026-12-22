@@ -102,7 +102,7 @@ jobs:
               "ci (22)"
             ],
             "codeql-analysis.yml" => [
-              "Analyze"
+              "Analyze (javascript)"
             ]
           }
 
