@@ -37,4 +37,4 @@ jobs:
           CI: true
       - name: Run tests
         if: github.ref == 'refs/heads/main' || github.event_name == 'pull_request'
-        run: npm test
+        run: npm test -- --runInBand
